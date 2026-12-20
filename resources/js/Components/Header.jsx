@@ -1,6 +1,15 @@
-import React from 'react';
+import React, { useRef, useState } from 'react';
 
 export default function Header() {
+  const [active, setActive] = useState(false)
+  const serchRef = useRef(null)
+  console.log(`search ref ${{serchRef}}`)
+  const handleClick=(e)=>{
+   serchRef.current.classList.toggle('search-input')
+  }
+  // const handleOff =()=>{
+  //   serchRef.current.style.display = 'block';
+  // }
   return (
     <>
 <header className="default-header">
@@ -42,22 +51,14 @@ export default function Header() {
 
             <li>
               <button className="search">
-                <span className="lnr lnr-magnifier" id="search"></span>
+                <span className="lnr lnr-magnifier" id="search" onClick={handleClick}></span>
               </button>
             </li>
           </ul>
         </div>
       </div>
     </nav>
-    <div className="search-input" id="search-input-box">
-      <div className="container">
-        <form className="d-flex justify-content-between">
-          <input type="text" className="form-control" id="search-input" placeholder="Search Here" />
-          <button type="submit" className="btn"></button>
-          <span className="lnr lnr-cross" id="close-search" title="Close Search"></span>
-        </form>
-      </div>
-    </div>
+   
   </header>
     </>
   );

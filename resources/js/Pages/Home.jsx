@@ -587,6 +587,6 @@ import MainLayout from '../Layouts/MainLayout';
     </MainLayout>
   );
 }
-Home.layout = page = <MainLayout children={page} />
+// Home.layout = page = <MainLayout children={page} />
 
 export default Home;

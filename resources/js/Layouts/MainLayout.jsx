@@ -5,7 +5,7 @@ import Footer from '../Components/Footer';
 export default function MainLayout({ children }) {
   return (
     <>
-      {/* <Header /> */}
+      <Header />
       <main>{children}</main>
       <Footer />
     </>
