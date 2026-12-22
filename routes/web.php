@@ -22,7 +22,7 @@ Route::get('/blog-single', fn () => Inertia::render('BlogSingle'))->name('blog.s
 Route::get('/contact', fn () => Inertia::render('Contacts'))->name('contact');
 
 // Dashboard
-Route::get('/dashboard', fn () => Inertia::render('Home'))
+Route::get('/dashboard', fn () => Inertia::render('Dashboard'))
     ->middleware(['auth', 'verified'])
     ->name('dashboard');
 

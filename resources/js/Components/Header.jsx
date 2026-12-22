@@ -1,15 +1,7 @@
-import React, { useRef, useState } from 'react';
+
 
 export default function Header() {
-  const [active, setActive] = useState(false)
-  const serchRef = useRef(null)
-  console.log(`search ref ${{serchRef}}`)
-  const handleClick=(e)=>{
-   serchRef.current.classList.toggle('search-input')
-  }
-  // const handleOff =()=>{
-  //   serchRef.current.style.display = 'block';
-  // }
+  
   return (
     <>
 <header className="default-header">
@@ -48,10 +40,11 @@ export default function Header() {
               </div>
             </li>
             <li><a href="/contact">Contacts</a></li>
+            <li><a href="/login">Login</a></li>
 
             <li>
               <button className="search">
-                <span className="lnr lnr-magnifier" id="search" onClick={handleClick}></span>
+                <span className="lnr lnr-magnifier" id="search" ></span>
               </button>
             </li>
           </ul>
